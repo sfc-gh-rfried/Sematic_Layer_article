@@ -1,9 +1,9 @@
 # Semantic Layer Foundations - Project Guidelines
 
-**Version:** 1.6.0  
-**Project:** Semantic Layer Presentation  
-**Last Updated:** January 2026  
-**Status:** Paused / Ready for Review
+**Version:** 1.7.0  
+**Project:** Semantic Layer Article & Presentation  
+**Last Updated:** January 31, 2026  
+**Status:** Article Published / Presentation Paused
 
 > **Note:** Filename (`_v1_0_0.md`) reflects initial version. See Version History for content evolution.
 
@@ -13,13 +13,34 @@
 
 | Artifact | Current Version | Status |
 |----------|-----------------|--------|
+| **Article HTML** | v1.0.0 | Complete - Healthcare theme |
+| **Article Markdown** | v1.0.0 | Medium.com optimized version |
 | Presentation HTML | v2.3.0 | Complete (26 slides: 23 main + 3 appendix) |
-| Visualization Prompts | v1.1.0 | Enhanced with individual image specs |
-| Generated Images | 22 of ~38 | Partial - core slides covered |
+| Visualization Prompts | v1.1.0 | Enhanced with healthcare theme |
+| Generated Images | 55 total | Complete - renamed with numbered convention |
 | Style Guide | v1.0.0 | Complete |
-| Project Guidelines | v1.6.0 | Current document |
+| Author Profile | v1.0.0 | Complete |
+| Project Guidelines | v1.7.0 | Current document |
 
-### Recent Changes (v2.3.0)
+### GitHub Repository
+**URL:** https://github.com/sfc-gh-rfried/Sematic_Layer_article
+
+**Rendering options:**
+- GitHub Pages: `https://sfc-gh-rfried.github.io/Sematic_Layer_article/semantic_layer_article_v1_0_0.html`
+- HTMLPreview: `https://htmlpreview.github.io/?https://github.com/sfc-gh-rfried/Sematic_Layer_article/blob/main/semantic_layer_article_v1_0_0.html`
+
+### Recent Changes (v1.7.0 - Article Publication)
+- Created `semantic_layer_article_v1_0_0.html` - Full article with Medium-inspired styling
+- Created `semantic_layer_article_medium_v1_0_0.md` - Medium.com publishing version with notes
+- Applied healthcare/medical theme throughout (encounters, patients, claims, readmission rates)
+- Renamed all 55 images to numbered convention: `{NN}_{category}_{description}.{ext}`
+- Updated visualization prompts for healthcare context (layer_vs_model, entities, portfolio icons)
+- Created `author_profile_roger_fried.md` with full LinkedIn-based profile
+- Created `README.md` for GitHub repository
+- Published to GitHub: https://github.com/sfc-gh-rfried/Sematic_Layer_article
+- Created LinkedIn announcement post
+
+### Previous Changes (v2.3.0 - Presentation)
 - Added `what-is-metadata` slide (defines metadata vs data vs logs)
 - Added `data-layers` slide (Physical/Logical/Semantic abstraction stack)
 - Added `catalog-vs-layer` and `catalog-synergy` slides (Data Catalog distinction)
@@ -29,10 +50,12 @@
 - Streamlined glossary to 18 essential terms across 6 categories
 
 ### Remaining Work (When Resumed)
-- Generate remaining images using prompts from `semantic_layer_visualization_prompts_v1_1_0.md`
+- Enable GitHub Pages for permanent article hosting
+- Regenerate healthcare-themed images (pending): `24_icon_pillar_entities.jpg`, `42_icon_sota_portfolio.jpg`
+- Submit article to Medium publication (Towards Data Science or similar)
+- Generate remaining presentation images using prompts from `semantic_layer_visualization_prompts_v1_1_0.md`
 - Review prompts file for excluded terminology and update if needed
 - Final review and polish
-- Consider adding images for new slides (data-layers, what-is-metadata, glossary)
 
 ---
 
@@ -315,20 +338,25 @@ When trimming or expanding content:
 
 ```
 Semantic_Layer_Foundations/
-├── semantic_layer_presentation_v2_3_0.html     # Current presentation (26 slides)
-├── semantic_layer_presentation_v2_2_0.html     # Previous version (appendix removed)
-├── semantic_layer_presentation_v2_1_0.html     # Earlier version (with appendix)
-├── semantic_layer_presentation_outline.md      # Original outline
-├── semantic_layer_project_guidelines_v1_0_0.md # This file (v1.6.0 content)
+├── README.md                                   # GitHub repo overview
+├── semantic_layer_article_v1_0_0.html          # Main article (healthcare theme)
+├── semantic_layer_article_medium_v1_0_0.md     # Medium.com version with publishing notes
+├── author_profile_roger_fried.md               # Author bio from LinkedIn
+├── semantic_layer_definitions_v1_0_0.md        # Core terminology and definitions
+├── semantic_layer_project_guidelines_v1_0_0.md # This file (v1.7.0 content)
+├── semantic_layer_visualization_prompts_v1_1_0.md # Image generation prompts (healthcare)
 ├── snowflake_style_guide_2026_v1_0_0.md        # Brand guidelines
-├── semantic_layer_visualization_prompts_v1_1_0.md    # Image generation prompts
-├── semantic_layer_visualization_prompts_v1_0_0.md    # Previous prompts version
-├── semantic_layer_visualization_specs_v1_0_0.md      # Visual specifications
-├── semantic_layer_visualization_proposals_v1_1_0.md  # Visual proposals
-└── images/                                     # Generated images (22 completed)
-    ├── semantic_layer_viz_*.jpg               # Generated visualizations
-    ├── Blue_Snowflake_icon_*.png              # Snowflake logos
-    └── White_Snowflake_icon_*.png
+├── AGENTS.md                                   # Cortex Code project config
+├── .gitignore                                  # Git ignore rules
+└── images/                                     # 55 visualization assets
+    ├── 01-07_*                                 # Article visuals (hero, iceberg, etc.)
+    ├── 08-14_diagram_*                         # Diagrams
+    ├── 15-23_viz_*                             # Conceptual visualizations
+    ├── 24-27_icon_pillar_*                     # Pillar icons
+    ├── 28-35_icon_*                            # Tempting shortcuts & costs
+    ├── 36-42_icon_*                            # Metadata & state-of-art
+    ├── 43-47_icon_*                            # Library icons
+    └── 48-52_logo_*                            # Logos & conclusion
 ```
 
 ---
@@ -344,6 +372,7 @@ Semantic_Layer_Foundations/
 | 1.4.0 | Jan 2026 | Project status update: presentation now at v2.2.0 (appendix removed); visualization prompts enhanced to v1.1.0 (30 individual images, richer descriptions); updated file structure; 18 of 30 images generated and integrated |
 | 1.5.0 | Jan 2026 | Added two new slides: `catalog-vs-layer` (Data Catalog vs Semantic Layer comparison) and `catalog-synergy` (How They Work Together with library analogy); presentation now v2.3.0 |
 | 1.6.0 | Jan 2026 | Project close-out update: Added `what-is-metadata`, `data-layers`, `dd-ontology`, `dd-glossary-1`, `dd-glossary-2` slides (26 total); removed excluded terminology (Vector Database, Headless Architecture, Neural-Symbolic, Universal Semantic Layer, Data Virtualisation); streamlined glossary to 18 terms; 22 images generated |
+| 1.7.0 | Jan 31, 2026 | Article publication: Created HTML article with healthcare theme; Medium-optimized markdown version; renamed 55 images to numbered convention; created author profile; published to GitHub repo; created LinkedIn announcement |
 
 ---
 
